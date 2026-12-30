@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wxalbum"
+version = "1.0.0"
+description = "WeChat official-account album archiver: resumable, human-assisted verification, inline original images, layout-preserving Markdown."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "RolandHuang17" }]
+keywords = ["wechat", "weixin", "album", "archive", "markdown", "crawler"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.urls]
+Homepage = "https://github.com/RolandHuang17/wechat-album-crawler-plus"
+
+[project.scripts]
+wxalbum = "wxalbum.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wxalbum*"]
